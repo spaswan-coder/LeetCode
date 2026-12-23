@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/spaswan-coder/LeetCode/tree/master/0001-two-sum) |
 | [0074-search-a-2d-matrix](https://github.com/spaswan-coder/LeetCode/tree/master/0074-search-a-2d-matrix) |
 | [0239-sliding-window-maximum](https://github.com/spaswan-coder/LeetCode/tree/master/0239-sliding-window-maximum) |
 | [0496-next-greater-element-i](https://github.com/spaswan-coder/LeetCode/tree/master/0496-next-greater-element-i) |
@@ -76,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/spaswan-coder/LeetCode/tree/master/0001-two-sum) |
 | [0138-copy-list-with-random-pointer](https://github.com/spaswan-coder/LeetCode/tree/master/0138-copy-list-with-random-pointer) |
 | [0141-linked-list-cycle](https://github.com/spaswan-coder/LeetCode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/spaswan-coder/LeetCode/tree/master/0142-linked-list-cycle-ii) |
