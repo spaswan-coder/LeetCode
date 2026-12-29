@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/spaswan-coder/LeetCode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/spaswan-coder/LeetCode/tree/master/0503-next-greater-element-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/spaswan-coder/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
+| [1207-unique-number-of-occurrences](https://github.com/spaswan-coder/LeetCode/tree/master/1207-unique-number-of-occurrences) |
 | [1901-find-a-peak-element-ii](https://github.com/spaswan-coder/LeetCode/tree/master/1901-find-a-peak-element-ii) |
 ## Binary Search
 |  |
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/spaswan-coder/LeetCode/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/spaswan-coder/LeetCode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0496-next-greater-element-i](https://github.com/spaswan-coder/LeetCode/tree/master/0496-next-greater-element-i) |
+| [1207-unique-number-of-occurrences](https://github.com/spaswan-coder/LeetCode/tree/master/1207-unique-number-of-occurrences) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
