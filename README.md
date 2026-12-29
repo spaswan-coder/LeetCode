@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/spaswan-coder/LeetCode/tree/master/0001-two-sum) |
 | [0015-3sum](https://github.com/spaswan-coder/LeetCode/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/spaswan-coder/LeetCode/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/spaswan-coder/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0074-search-a-2d-matrix](https://github.com/spaswan-coder/LeetCode/tree/master/0074-search-a-2d-matrix) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/spaswan-coder/LeetCode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
@@ -62,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/spaswan-coder/LeetCode/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/spaswan-coder/LeetCode/tree/master/0016-3sum-closest) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/spaswan-coder/LeetCode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/spaswan-coder/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0061-rotate-list](https://github.com/spaswan-coder/LeetCode/tree/master/0061-rotate-list) |
@@ -107,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/spaswan-coder/LeetCode/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/spaswan-coder/LeetCode/tree/master/0016-3sum-closest) |
 | [0148-sort-list](https://github.com/spaswan-coder/LeetCode/tree/master/0148-sort-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/spaswan-coder/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 ## Merge Sort
